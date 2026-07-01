@@ -1,0 +1,1032 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Wed Jul  1 14:26:27 2026
+# Process ID: 21508
+# Current directory: E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.runs/synth_1
+# Command line: vivado.exe -log aml_kem_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source aml_kem_top.tcl
+# Log file: E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.runs/synth_1/aml_kem_top.vds
+# Journal file: E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.runs/synth_1\vivado.jou
+# Running On: vzwang, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 24, Host memory: 34053 MB
+#-----------------------------------------------------------
+source aml_kem_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 508.066 ; gain = 179.781
+Command: read_checkpoint -auto_incremental -incremental E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/utils_1/imports/synth_1/aml_kem_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/utils_1/imports/synth_1/aml_kem_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top aml_kem_top -part xc7z035ffg676-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z035'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z035'
+INFO: [Device 21-403] Loading part xc7z035ffg676-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22040
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1439.488 ; gain = 438.750
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'aml_kem_top' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aml_kem_top.v:5]
+INFO: [Synth 8-6157] synthesizing module 'kem_keygen_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_core.v:5]
+INFO: [Synth 8-6157] synthesizing module 'kem_public_t_pack_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_public_t_pack_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'kem_public_t_pack_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_public_t_pack_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'kem_keygen_seed_expand' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_seed_expand.v:5]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_seed_expand.v:137]
+INFO: [Synth 8-6155] done synthesizing module 'kem_keygen_seed_expand' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_seed_expand.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_indcpa_keygen_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_keygen_core.v:4]
+	Parameter USE_SPLIT_KDF bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_keygen_noise_vec' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_noise_vec.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_noise_poly_sampler' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_noise_poly_sampler.v:4]
+	Parameter USE_SEED_BUS bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_cbd_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_cbd_stream.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_cbd_stream.v:118]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_cbd_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_cbd_stream.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_noise_poly_sampler.v:148]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_noise_poly_sampler' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_noise_poly_sampler.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_noise_vec.v:114]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_keygen_noise_vec' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_noise_vec.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_keygen_tvec' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_tvec.v:4]
+	Parameter PREFETCH_A bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_keygen_trow' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_trow.v:4]
+	Parameter PREFETCH_A bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_keygen_row_acc' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_row_acc.v:4]
+	Parameter PREFETCH_A bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_arow_gen' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_arow_gen.v:4]
+	Parameter GROUP4 bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_uniform_parse_q3329_group4' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_uniform_parse_q3329_group4.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_uniform_parse_q3329_group4' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_uniform_parse_q3329_group4.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_arow_gen' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_arow_gen.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_keygen_row_acc' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_row_acc.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_keygen_pk_finish' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_pk_finish.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_montgomery_reduce_lut' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_montgomery_reduce_lut.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_reduce_q3329_pipe' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_reduce_q3329_pipe.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_reduce_q3329_pipe' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_reduce_q3329_pipe.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_montgomery_reduce_lut' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_montgomery_reduce_lut.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_keygen_pk_finish' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_pk_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_keygen_trow' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_trow.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_keygen_tvec' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_tvec.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_keygen_pack_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_pack_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_polyvec_tobytes_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_tobytes_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_poly_tobytes_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_poly_tobytes_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_poly_tobytes_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_poly_tobytes_stream.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_tobytes_stream.v:80]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_polyvec_tobytes_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_tobytes_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_keygen_pack_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_pack_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_indcpa_keygen_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_keygen_core.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_keygen_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:4]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[0]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[1]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[2]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[3]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[4]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[5]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[6]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "distributed" is ignored, object 'rho_words[7]' is not inferred as ram due to incorrect usage [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:160]
+INFO: [Synth 8-6157] synthesizing module 'aigis_keygen_noise_sampler' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_noise_sampler.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_noise_sampler.v:165]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_keygen_noise_sampler' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_noise_sampler.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_matvec_arow3' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_matvec_arow3.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_arow_gen' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_arow_gen.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_uniform_parse_q7681' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_uniform_parse_q7681.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_uniform_parse_q7681' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_uniform_parse_q7681.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_arow_gen' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_arow_gen.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_matvec_arow3' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_matvec_arow3.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_dp_ram' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+	Parameter ADDR_W bound to: 7 - type: integer 
+	Parameter DATA_W bound to: 26 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'aigis_dp_ram' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+INFO: [Synth 8-6157] synthesizing module 'aigis_dp_ram__parameterized0' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+	Parameter ADDR_W bound to: 9 - type: integer 
+	Parameter DATA_W bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'aigis_dp_ram__parameterized0' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_keygen_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_core.v:1137]
+INFO: [Synth 8-6155] done synthesizing module 'kem_keygen_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_core.v:5]
+INFO: [Synth 8-6157] synthesizing module 'kem_encap_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_encap_core.v:5]
+INFO: [Synth 8-6157] synthesizing module 'aigis_encap_ss_finish' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_ss_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_encap_ss_finish' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_ss_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'kem_encap_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_encap_core.v:5]
+INFO: [Synth 8-6157] synthesizing module 'kem_decap_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_decap_core.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_indcpa_dec_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_dec_core.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_decap_ct_unpack' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_decap_ct_unpack.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_decap_ct_unpack' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_decap_ct_unpack.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_decap_msg_recover' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_decap_msg_recover.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_decap_msg_recover' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_decap_msg_recover.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_indcpa_dec_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_dec_core.v:4]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator !== with logical equality operator != [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_decap_core.v:820]
+INFO: [Synth 8-6157] synthesizing module 'aigis_decap_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_decap_ct_unpack' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_ct_unpack.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_decap_ct_unpack' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_ct_unpack.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_polyvec_ntt_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_ntt_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_polyvec_ntt_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_ntt_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_polyvec_frombytes_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_frombytes_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_polyvec_frombytes_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_frombytes_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_decap_pointwise_acc' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_pointwise_acc.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_decap_pointwise_acc' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_pointwise_acc.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_poly_intt_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_poly_intt_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_poly_intt_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_poly_intt_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_decap_msg_recover' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_msg_recover.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_msg_recover.v:121]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_decap_msg_recover' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_msg_recover.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_decap_kr_gen' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_kr_gen.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_decap_kr_gen' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_kr_gen.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_decap_ss_finish' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_ss_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_decap_ss_finish' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_ss_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_decap_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'kem_decap_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_decap_core.v:5]
+INFO: [Synth 8-6157] synthesizing module 'aigis_owcpa_enc_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_encap_sp_ntt' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_sp_ntt.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_encap_sp_ntt' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_sp_ntt.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_encap_noise_sampler' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_noise_sampler.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_noise_sampler.v:162]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_encap_noise_sampler' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_noise_sampler.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_encap_at_matvec' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_at_matvec.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_encap_at_matvec' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_at_matvec.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_encap_bp_finish' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_bp_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_encap_bp_finish' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_bp_finish.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_polyvec_pk_decompress' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_polyvec_pk_decompress' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_poly_frommsg' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_poly_frommsg.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_poly_frommsg.v:54]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_poly_frommsg' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_poly_frommsg.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_encap_v_finish' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_v_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_encap_v_finish' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_v_finish.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_encap_ct_pack' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_ct_pack.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_ct_pack.v:91]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_encap_ct_pack' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_ct_pack.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_owcpa_enc_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_polyvec_frombytes_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_frombytes_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_polyvec_frombytes_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_frombytes_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'kem_ct_compress_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_ct_compress_stream.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'kem_ct_compress_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_ct_compress_stream.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_indcpa_enc_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_enc_core.v:4]
+	Parameter USE_SPLIT_KDF bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_pk_unpack_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_pk_unpack_stream.v:4]
+	Parameter USE_EXTERNAL_FROMBYTES bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_pk_unpack_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_pk_unpack_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_poly_frommsg_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_poly_frommsg_stream.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_poly_frommsg_stream.v:71]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_poly_frommsg_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_poly_frommsg_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_encap_noise_vec' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_noise_vec.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_noise_poly_sampler__parameterized0' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_noise_poly_sampler.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_noise_poly_sampler.v:148]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_noise_poly_sampler__parameterized0' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_noise_poly_sampler.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_noise_vec.v:118]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_encap_noise_vec' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_noise_vec.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_encap_at_tvec' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_at_tvec.v:4]
+	Parameter PREFETCH_A bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mlkem_keygen_row_acc__parameterized0' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_row_acc.v:4]
+	Parameter GEN_AT bound to: 1'b1 
+	Parameter PREFETCH_A bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_keygen_row_acc__parameterized0' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_row_acc.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_encap_at_tvec' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_at_tvec.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_encap_bp_finish' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_bp_finish.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_polyvec_intt_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_intt_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_dp_ram__parameterized1' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+	Parameter ADDR_W bound to: 7 - type: integer 
+	Parameter DATA_W bound to: 24 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'aigis_dp_ram__parameterized1' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_polyvec_intt_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_intt_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_encap_bp_finish' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_bp_finish.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_encap_v_finish' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_v_finish.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_encap_v_finish' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_v_finish.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_encap_ct_pack_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_ct_pack_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_encap_ct_pack_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_encap_ct_pack_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_indcpa_enc_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_enc_core.v:4]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_kdf_shake_stop' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_kdf_shake_stop.v:3]
+INFO: [Synth 8-638] synthesizing module 'Keccak1600' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Keccak1600.vhd:41]
+INFO: [Synth 8-3491] module 'Round' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:19' bound to instance 'RoundFunction' of component 'Round' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Keccak1600.vhd:85]
+INFO: [Synth 8-638] synthesizing module 'Round' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:39]
+	Parameter SIZE bound to: 1600 - type: integer 
+INFO: [Synth 8-3491] module 'RegisterFDRE' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/RegisterFDRE.vhd:18' bound to instance 'Reg' of component 'RegisterFDRE' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'RegisterFDRE' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/RegisterFDRE.vhd:37]
+	Parameter SIZE bound to: 1600 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'RegisterFDRE' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/RegisterFDRE.vhd:37]
+INFO: [Synth 8-3491] module 'theta' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/theta.vhd:19' bound to instance 'T' of component 'theta' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:112]
+INFO: [Synth 8-638] synthesizing module 'theta' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/theta.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'theta' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/theta.vhd:28]
+INFO: [Synth 8-3491] module 'rho' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/rho.vhd:19' bound to instance 'R' of component 'rho' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:113]
+INFO: [Synth 8-638] synthesizing module 'rho' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/rho.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'rho' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/rho.vhd:28]
+INFO: [Synth 8-3491] module 'pi' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/pi.vhd:19' bound to instance 'P' of component 'pi' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:114]
+INFO: [Synth 8-638] synthesizing module 'pi' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/pi.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'pi' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/pi.vhd:28]
+INFO: [Synth 8-3491] module 'chi' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/chi.vhd:19' bound to instance 'C' of component 'chi' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:115]
+INFO: [Synth 8-638] synthesizing module 'chi' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/chi.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'chi' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/chi.vhd:28]
+INFO: [Synth 8-3491] module 'iota' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/iota.vhd:19' bound to instance 'I' of component 'iota' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:116]
+INFO: [Synth 8-638] synthesizing module 'iota' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/iota.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'iota' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/iota.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'Round' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Round.vhd:39]
+INFO: [Synth 8-3491] module 'StateMachine' declared at 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/StateMachine.vhd:19' bound to instance 'FSM' of component 'StateMachine' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Keccak1600.vhd:102]
+INFO: [Synth 8-638] synthesizing module 'StateMachine' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/StateMachine.vhd:35]
+INFO: [Synth 8-256] done synthesizing module 'StateMachine' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/StateMachine.vhd:35]
+INFO: [Synth 8-256] done synthesizing module 'Keccak1600' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/Keccak1600.vhd:41]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_kdf_shake_stop' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_kdf_shake_stop.v:3]
+INFO: [Synth 8-6157] synthesizing module 'kem_shared_hash_kdf_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_shared_hash_kdf_core.v:6]
+INFO: [Synth 8-6157] synthesizing module 'aigis_hash_sha3_256_896_client' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_hash_sha3_256_896_client.v:3]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_hash_sha3_256_896_client.v:114]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_hash_sha3_256_896_client' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_hash_sha3_256_896_client.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_kdf_shake_stop_client' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_kdf_shake_stop_client.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_kdf_shake_stop_client' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_kdf_shake_stop_client.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'kem_shared_hash_kdf_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_shared_hash_kdf_core.v:6]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_polyvec_ntt_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_ntt_stream.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_polyvec_ntt_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_polyvec_ntt_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'kem_shared_ntt_intt_arb4' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_shared_ntt_intt_arb4.v:4]
+	Parameter CHAIN_START bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'kem_shared_ntt_intt_arb4' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_shared_ntt_intt_arb4.v:4]
+INFO: [Synth 8-6157] synthesizing module 'pq_ntt_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/pq_ntt_core.v:3]
+INFO: [Synth 8-6157] synthesizing module 'aigis_dp_ram__parameterized2' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+	Parameter ADDR_W bound to: 7 - type: integer 
+	Parameter DATA_W bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'aigis_dp_ram__parameterized2' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_dp_ram.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pq_ntt_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/pq_ntt_core.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pq_intt_core' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/pq_intt_core.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pq_intt_core' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/pq_intt_core.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mlkem_pointwise_acc' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_pointwise_acc.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mlkem_pointwise_acc' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_pointwise_acc.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_pointwise_acc3' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_pointwise_acc3.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_pointwise_acc3' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_pointwise_acc3.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_pointwise_acc3_ntt' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_pointwise_acc3_ntt.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_pointwise_acc3_ntt' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_pointwise_acc3_ntt.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_cbd8_stream' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_cbd8_stream.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aigis_cbd8' [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_cbd8.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_cbd8' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_cbd8.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_cbd8_stream.v:103]
+INFO: [Synth 8-6155] done synthesizing module 'aigis_cbd8_stream' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_cbd8_stream.v:4]
+INFO: [Synth 8-226] default block is never used [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aml_kem_top.v:2981]
+INFO: [Synth 8-6155] done synthesizing module 'aml_kem_top' (0#1) [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aml_kem_top.v:5]
+WARNING: [Synth 8-6014] Unused sequential element active_family_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_seed_expand.v:123]
+WARNING: [Synth 8-6014] Unused sequential element word_hold_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_cbd_stream.v:107]
+WARNING: [Synth 8-6014] Unused sequential element cbd_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_noise_poly_sampler.v:77]
+WARNING: [Synth 8-6014] Unused sequential element group_ctr_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_row_acc.v:181]
+WARNING: [Synth 8-6014] Unused sequential element lane_ctr_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_row_acc.v:183]
+WARNING: [Synth 8-6014] Unused sequential element a_group_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_row_acc.v:96]
+WARNING: [Synth 8-6014] Unused sequential element finish_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_keygen_trow.v:141]
+WARNING: [Synth 8-6014] Unused sequential element seed_out_idx_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_keygen_core.v:498]
+WARNING: [Synth 8-6014] Unused sequential element ntt_e_finished_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_keygen_core.v:518]
+WARNING: [Synth 8-6014] Unused sequential element pk_pack_feed_count_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_keygen_core.v:531]
+WARNING: [Synth 8-6014] Unused sequential element rho_reg was removed. 
+WARNING: [Synth 8-6014] Unused sequential element sigma_reg was removed. 
+WARNING: [Synth 8-6014] Unused sequential element ext_pk_pack_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/mlkem_indcpa_keygen_core.v:532]
+WARNING: [Synth 8-6014] Unused sequential element cbd_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_noise_sampler.v:110]
+WARNING: [Synth 8-6014] Unused sequential element active_pk_bytes_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1025]
+WARNING: [Synth 8-6014] Unused sequential element active_sk_words_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1027]
+WARNING: [Synth 8-6014] Unused sequential element poly_ctr_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1028]
+WARNING: [Synth 8-6014] Unused sequential element byte_ctr_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:404]
+WARNING: [Synth 8-6014] Unused sequential element ntt_feed_high_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1041]
+WARNING: [Synth 8-6014] Unused sequential element pk_total_byte_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1098]
+WARNING: [Synth 8-6014] Unused sequential element pk_word_byte_ctr_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1099]
+WARNING: [Synth 8-6014] Unused sequential element pk_word_acc_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1100]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp0_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1109]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp1_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1110]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp2_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1111]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp3_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1112]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp4_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1113]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp5_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1114]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp6_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1115]
+WARNING: [Synth 8-6014] Unused sequential element pk_comp7_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1116]
+WARNING: [Synth 8-6014] Unused sequential element pk_bits_r_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1117]
+WARNING: [Synth 8-6014] Unused sequential element pk_mask_r_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1118]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled0_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1119]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled1_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1120]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled2_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1121]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled3_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1122]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled4_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1123]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled5_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1124]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled6_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1125]
+WARNING: [Synth 8-6014] Unused sequential element pk_scaled7_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1126]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi0_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1127]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi1_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1128]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi2_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1129]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi3_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1130]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi4_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1131]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi5_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1132]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi6_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1133]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_hi7_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1134]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo0_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1135]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo1_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1136]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo2_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1137]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo3_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1138]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo4_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1139]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo5_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1140]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo6_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1141]
+WARNING: [Synth 8-6014] Unused sequential element pk_prod_lo7_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1142]
+WARNING: [Synth 8-6014] Unused sequential element pk_pack_buf_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1143]
+WARNING: [Synth 8-6014] Unused sequential element pk_pack_bits_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1144]
+WARNING: [Synth 8-6014] Unused sequential element pk_group_bits_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1145]
+WARNING: [Synth 8-6014] Unused sequential element sk_word_count_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1175]
+WARNING: [Synth 8-6014] Unused sequential element sk_pk_copy_wait_armed_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1177]
+WARNING: [Synth 8-6014] Unused sequential element sk_tail_idx_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_keygen_core.v:1178]
+WARNING: [Synth 8-6014] Unused sequential element mlkem_active_k_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_keygen_core.v:1004]
+WARNING: [Synth 8-6014] Unused sequential element aigis_frontend_pk_done_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_encap_core.v:978]
+WARNING: [Synth 8-6014] Unused sequential element aigis_trace_last_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/kem_encap_core.v:983]
+WARNING: [Synth 8-6014] Unused sequential element bitbuf_next_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_frombytes_stream.v:108]
+WARNING: [Synth 8-6014] Unused sequential element bitcnt_next_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_frombytes_stream.v:109]
+WARNING: [Synth 8-6014] Unused sequential element output_accept_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_frombytes_stream.v:110]
+WARNING: [Synth 8-6014] Unused sequential element input_accept_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_frombytes_stream.v:111]
+WARNING: [Synth 8-6014] Unused sequential element bp_loaded_groups_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_pointwise_acc.v:227]
+WARNING: [Synth 8-6014] Unused sequential element sk_loaded_groups_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_pointwise_acc.v:239]
+WARNING: [Synth 8-6014] Unused sequential element ntt_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:296]
+WARNING: [Synth 8-6014] Unused sequential element sk_unpack_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:313]
+WARNING: [Synth 8-6014] Unused sequential element pw_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:323]
+WARNING: [Synth 8-6014] Unused sequential element intt_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:346]
+WARNING: [Synth 8-6014] Unused sequential element msg_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:363]
+WARNING: [Synth 8-6014] Unused sequential element kr_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:375]
+WARNING: [Synth 8-6014] Unused sequential element ss_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_decap_core.v:396]
+WARNING: [Synth 8-6014] Unused sequential element sampler_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_sp_ntt.v:242]
+WARNING: [Synth 8-6014] Unused sequential element sampler_finished_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_sp_ntt.v:252]
+WARNING: [Synth 8-6014] Unused sequential element cbd_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_noise_sampler.v:119]
+WARNING: [Synth 8-6014] Unused sequential element out_add_pair_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_bp_finish.v:373]
+WARNING: [Synth 8-6014] Unused sequential element bitbuf_next_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:146]
+WARNING: [Synth 8-6014] Unused sequential element bitcnt_next_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:147]
+WARNING: [Synth 8-6014] Unused sequential element word_ctr_next_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:148]
+WARNING: [Synth 8-6014] Unused sequential element coeff_ctr_next_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:149]
+WARNING: [Synth 8-6014] Unused sequential element input_accept_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:150]
+WARNING: [Synth 8-6014] Unused sequential element coeff_accept_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:151]
+WARNING: [Synth 8-6014] Unused sequential element rho_accept_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_polyvec_pk_decompress.v:152]
+WARNING: [Synth 8-6014] Unused sequential element word_ctr_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_poly_frommsg.v:41]
+WARNING: [Synth 8-6014] Unused sequential element pk_lo_valid_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_v_finish.v:322]
+WARNING: [Synth 8-6014] Unused sequential element pk_lo_poly_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_v_finish.v:323]
+WARNING: [Synth 8-6014] Unused sequential element pk_lo_addr_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_v_finish.v:324]
+WARNING: [Synth 8-6014] Unused sequential element msg_lo_valid_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_encap_v_finish.v:330]
+WARNING: [Synth 8-6014] Unused sequential element c2_sp_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:621]
+WARNING: [Synth 8-6014] Unused sequential element c2_noise_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:622]
+WARNING: [Synth 8-6014] Unused sequential element c1_noise_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:409]
+WARNING: [Synth 8-6014] Unused sequential element c1_mac_prefetch_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:445]
+WARNING: [Synth 8-6014] Unused sequential element c2_msg_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:530]
+WARNING: [Synth 8-6014] Unused sequential element pack_start_reg was removed.  [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/sources_1/aigis_owcpa_enc_core.v:509]
+INFO: [Common 17-14] Message 'Synth 8-6014' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-4767] Trying to implement RAM ' ' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+	1: RAM read is not driven by RAM register. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM ' ' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+	1: RAM read is not driven by RAM register. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM ' ' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+	1: RAM read is not driven by RAM register. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM ' ' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+	1: RAM read is not driven by RAM register. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM ' ' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+	1: RAM read is not driven by RAM register. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM dissolved into registers
+WARNING: [Synth 8-3848] Net data0 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data1 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data2 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data3 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data4 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data5 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data6 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data7 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data8 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data9 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data10 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data11 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data12 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data13 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data14 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data15 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data16 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data17 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data18 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data19 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data20 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data21 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data22 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data23 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data24 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data25 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data26 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data27 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data28 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data29 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data30 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data31 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data32 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data33 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data34 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data35 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data36 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data37 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data38 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data39 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data40 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data41 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data42 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data43 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data44 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data45 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data46 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data47 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data48 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data49 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data50 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data51 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data52 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data53 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data54 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data55 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data56 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data57 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data58 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data59 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data60 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data61 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data62 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data63 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data64 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data65 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data66 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data67 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data68 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data69 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data70 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data71 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data72 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data73 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data74 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data75 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data76 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data77 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data78 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data79 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data80 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data81 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data82 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data83 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data84 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data85 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data86 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data87 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data88 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data89 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data90 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data91 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data92 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data93 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data94 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data95 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data96 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data97 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data98 in module/entity pq_ntt_core does not have driver.
+WARNING: [Synth 8-3848] Net data99 in module/entity pq_ntt_core does not have driver.
+INFO: [Common 17-14] Message 'Synth 8-3848' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-4767] Trying to implement RAM ' ' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+	1: RAM read is not driven by RAM register. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM ' ' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+	1: RAM read is not driven by RAM register. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM dissolved into registers
+WARNING: [Synth 8-7129] Port out_ready in module mlkem_polyvec_ntt_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alg_para[2] in module aigis_hash_sha3_256_896_client is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alg_para[1] in module aigis_hash_sha3_256_896_client is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alg_para[0] in module aigis_hash_sha3_256_896_client is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bp_poly[1] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bp_poly[0] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bp_group[4] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bp_group[3] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bp_group[2] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bp_group[1] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bp_group[0] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port v_group[4] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port v_group[3] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port v_group[2] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port v_group[1] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port v_group[0] in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ext_comp_done_group in module mlkem_encap_ct_pack_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ext_pw_out_last in module mlkem_encap_v_finish is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ext_pw_done in module mlkem_encap_v_finish is either unconnected or has no load
+WARNING: [Synth 8-7129] Port out_ready in module mlkem_polyvec_intt_stream is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[255] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[254] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[253] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[252] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[251] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[250] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[249] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[248] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[247] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[246] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[245] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[244] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[243] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[242] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[241] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[240] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[239] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[238] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[237] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[236] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[235] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[234] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[233] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[232] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[231] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[230] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[229] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[228] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[227] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[226] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[225] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[224] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[223] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[222] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[221] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[220] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[219] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[218] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[217] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[216] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[215] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[214] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[213] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[212] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[211] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[210] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[209] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[208] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[207] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[206] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[205] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[204] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[203] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[202] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[201] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[200] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[199] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[198] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[197] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[196] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[195] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[194] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[193] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[192] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[191] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[190] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[189] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[188] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[187] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[186] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[185] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[184] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[183] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[182] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[181] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[180] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[179] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[178] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[177] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port seed_words[176] in module mlkem_noise_poly_sampler__parameterized0 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2047.969 ; gain = 1047.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2047.969 ; gain = 1047.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2047.969 ; gain = 1047.230
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.674 . Memory (MB): peak = 2057.180 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/synth_200m_reports/clock_200m_temp.xdc]
+Finished Parsing XDC File [E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/synth_200m_reports/clock_200m_temp.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2262.148 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.446 . Memory (MB): peak = 2273.781 ; gain = 11.633
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z035ffg676-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+kem_keygen_core__GB0aml_kem_top__GCB2kem_decap_core__GB0kem_keygen_core__GB2aml_kem_top__GCB5aml_kem_top__GCB4mlkem_indcpa_enc_core__GB1kem_decap_core__GB1kem_keygen_core__GB1pq_intt_coremlkem_pointwise_accaml_kem_top__GCB0mlkem_indcpa_enc_core__GB0aml_kem_top__GCB1kem_ct_compress_stream---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Mimic Skeleton from Reference
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Mimic Skeleton from Reference : Time (s): cpu = 00:00:35 ; elapsed = 00:00:37 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: yes
+
+   Stitch points used : changed
+
+
+2. Change Summary
+
+Report Incremental Modules: 
++-+----------------+------------+----------+----------+
+| |Changed Modules |Replication |Instances |Changed % |
++-+----------------+------------+----------+----------+
++-+----------------+------------+----------+----------+
+
+
+   Full Design Size (number of cells) : 308190
+   Resynthesis Design Size (number of cells) : 0
+   Resynth % : 0.0000,  Reuse % : 100.0000
+
+3. Reference Checkpoint Information
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+| DCP Location:  | E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.srcs/utils_1/imports/synth_1/aml_kem_top.dcp |
++-----------------------------------------------------------------------------------------------------------------------------------+
+
+
++--------------------------------+------------------------------+
+|         DCP Information        |             Value            |
++--------------------------------+------------------------------+
+| Vivado Version                 |                    v2023.2 |
+| DCP State                      |                              |
++--------------------------------+------------------------------+
+
+
+
+Report RTL Partitions: 
++------+-----------------------------------+------------+----------+
+|      |RTL Partition                      |Replication |Instances |
++------+-----------------------------------+------------+----------+
+|1     |kem_keygen_core__GB0_#REUSE#       |           1|         0|
+|2     |kem_keygen_core__GB1_#REUSE#       |           1|         0|
+|3     |kem_keygen_core__GB2_#REUSE#       |           1|         0|
+|4     |kem_decap_core__GB0_#REUSE#        |           1|         0|
+|5     |kem_decap_core__GB1_#REUSE#        |           1|         0|
+|6     |kem_ct_compress_stream_#REUSE#     |           1|         0|
+|7     |mlkem_indcpa_enc_core__GB0_#REUSE# |           1|         0|
+|8     |mlkem_indcpa_enc_core__GB1_#REUSE# |           1|         0|
+|9     |pq_intt_core_#REUSE#               |           1|         0|
+|10    |mlkem_pointwise_acc_#REUSE#        |           1|         0|
+|11    |aml_kem_top__GCB0_#REUSE#          |           1|         0|
+|12    |aml_kem_top__GCB1_#REUSE#          |           1|         0|
+|13    |aml_kem_top__GCB2_#REUSE#          |           1|         0|
+|14    |aml_kem_top__GCB4_#REUSE#          |           1|         0|
+|15    |aml_kem_top__GCB5_#REUSE#          |           1|         0|
++------+-----------------------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 900 (col length:140)
+BRAMs: 1000 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7077] IncrSyn: subsequent runs will still be incremental as the reference run was parallel and that data is reused
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:38 ; elapsed = 00:00:45 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Stitch Unchanged AreaOpt Partitions
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Stitch Unchanged AreaOpt Partitions : Time (s): cpu = 00:00:39 ; elapsed = 00:00:46 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:45 ; elapsed = 00:00:53 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:45 ; elapsed = 00:00:53 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7077] IncrSyn: subsequent runs will still be incremental as the reference run was parallel and that data is reused
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:46 ; elapsed = 00:00:53 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Stitch Unchanged Partitions
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Stitch Unchanged Partitions : Time (s): cpu = 00:00:46 ; elapsed = 00:00:54 . Memory (MB): peak = 2273.781 ; gain = 1273.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance math_intt_i/bank0_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_intt_i/bank0_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_intt_i/bank1_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_intt_i/bank1_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_intt_i/k_ctr_reg_rep (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_poly_ntt_i/ram0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_poly_ntt_i/ram1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_poly_ntt_i/ram2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_poly_ntt_i/ram3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/sp_i/sp_ram_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/sp_i/sp_ram_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/sp_i/sp_ram_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/sp_i/sp_ram_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_mac_i/sp_ram_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_mac_i/sp_ram_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_mac_i/sp_ram_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_mac_i/sp_ram_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_mac_i/matvec_i/a0_mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_mac_i/matvec_i/a1_mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/bp_ram_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/bp_ram_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/bp_ram_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/bp_ram_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/ep_ram_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/ep_ram_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/ep_ram_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c1_finish_i/ep_ram_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/pk_ram0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/pk_ram1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/pk_ram2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/pk_ram3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/sp_ram0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/sp_ram1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/sp_ram2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/sp_ram3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/v_ram/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/c2_v_i/epp_ram/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance aigis_shared_owcpa_i/pk_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/matvec_i/a0_mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/matvec_i/a1_mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/s_hat_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/t_hat_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/t_hat_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/t_hat_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/t_hat_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/e_0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/e_1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/e_2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/e_3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/aigis_keygen_i/sk_pre_store/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_ntt_i/bank0_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_ntt_i/bank0_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_ntt_i/bank1_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance math_ntt_i/bank1_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance k_ctr_reg_rep (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance k_ctr_reg_rep__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/bp_ntt_i/ram0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/bp_ntt_i/ram1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/bp_ntt_i/ram2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/bp_ntt_i/ram3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/bp_ram0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/bp_ram1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/bp_ram2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/bp_ram3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/sk_ram0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/sk_ram1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/sk_ram2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/pw_i/sk_ram3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance decap_core_i/decap_core/intt_i/ram_i/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/mlkem_indcpa_i/raw_noise_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance keygen_core_i/mlkem_indcpa_i/raw_noise_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_ienc_i/u_bp/intt_vec_i/ram0/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_ienc_i/u_bp/intt_vec_i/ram1/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_ienc_i/u_bp/intt_vec_i/ram2/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance mlkem_shared_ienc_i/u_bp/intt_vec_i/ram3/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:55 ; elapsed = 00:01:03 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:55 ; elapsed = 00:01:03 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:57 ; elapsed = 00:01:06 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:58 ; elapsed = 00:01:06 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:59 ; elapsed = 00:01:08 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:59 ; elapsed = 00:01:08 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+---------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                                                                        | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+---------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|aml_kem_top | math_intt_i/wr_bank_reg                                                         | 11     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | math_intt_i/wr_addr0_reg[6]                                                     | 11     | 7     | NO           | NO                 | YES               | 7      | 0       | 
+|aml_kem_top | math_intt_i/mont0_final_reg                                                     | 7      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | math_intt_i/mont0_a0_reg[15]                                                    | 4      | 16    | NO           | NO                 | YES               | 16     | 0       | 
+|aml_kem_top | math_intt_i/wr_sum0_reg[15]                                                     | 4      | 16    | NO           | NO                 | YES               | 16     | 0       | 
+|aml_kem_top | math_intt_i/mont0_a1_reg[15]                                                    | 4      | 16    | NO           | NO                 | YES               | 16     | 0       | 
+|aml_kem_top | math_intt_i/wr_sum1_reg[15]                                                     | 4      | 16    | NO           | NO                 | YES               | 16     | 0       | 
+|aml_kem_top | math_intt_i/wr_diff0_reg[15]                                                    | 4      | 16    | NO           | YES                | YES               | 16     | 0       | 
+|aml_kem_top | math_intt_i/wr_step_reg                                                         | 9      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | math_intt_i/wr_addr1_reg[6]                                                     | 11     | 7     | NO           | NO                 | YES               | 7      | 0       | 
+|aml_kem_top | math_intt_i/wr_diff1_reg[15]                                                    | 4      | 16    | NO           | YES                | YES               | 16     | 0       | 
+|aml_kem_top | math_ntt_i/wr_bank_reg                                                          | 10     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | math_ntt_i/wr_addr0_reg[6]                                                      | 10     | 7     | NO           | NO                 | YES               | 7      | 0       | 
+|aml_kem_top | math_ntt_i/mont1_a0_reg[15]                                                     | 5      | 16    | NO           | NO                 | YES               | 16     | 0       | 
+|aml_kem_top | math_ntt_i/mont1_a1_reg[15]                                                     | 4      | 16    | NO           | NO                 | YES               | 16     | 0       | 
+|aml_kem_top | math_ntt_i/wr_step_reg                                                          | 8      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | math_ntt_i/wr_addr1_reg[6]                                                      | 10     | 7     | NO           | NO                 | YES               | 7      | 0       | 
+|aml_kem_top | keygen_core_i/mlkem_indcpa_i/u_tvec/u_trow/u_finish/last_pipe_reg[9]            | 10     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | keygen_core_i/mlkem_indcpa_i/u_tvec/u_trow/u_finish/group_pipe_reg[9][5]        | 10     | 6     | NO           | NO                 | NO                | 6      | 0       | 
+|aml_kem_top | keygen_core_i/mlkem_indcpa_i/u_tvec/u_trow/u_finish/e_pipe_reg[9][47]           | 10     | 48    | NO           | NO                 | YES               | 48     | 0       | 
+|aml_kem_top | aigis_ntt_pw_i/out_valid_reg                                                    | 10     | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | aigis_ntt_pw_i/terms5_reg[1]                                                    | 6      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|aml_kem_top | aigis_arow_pw_i/out_valid_reg                                                   | 10     | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | aigis_arow_pw_i/terms5_reg[1]                                                   | 6      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|aml_kem_top | keygen_core_i/mlkem_indcpa_i/u_tvec/u_trow/u_finish/red0_i/sign_d3_reg          | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | keygen_core_i/mlkem_indcpa_i/u_tvec/u_trow/u_finish/red1_i/sign_d3_reg          | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | keygen_core_i/mlkem_indcpa_i/u_tvec/u_trow/u_finish/red0_i/red1_i/out_valid_reg | 9      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | mlkem_shared_pw_i/pw3_last_reg                                                  | 5      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | mlkem_shared_pw_i/pw3_vec0_reg                                                  | 5      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|aml_kem_top | mlkem_shared_pw_i/pw2_group_reg[0]                                              | 4      | 6     | YES          | NO                 | YES               | 6      | 0       | 
+|aml_kem_top | mlkem_shared_pw_i/red4_lane_reg[1]                                              | 5      | 2     | YES          | NO                 | YES               | 2      | 0       | 
++------------+---------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name              | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|aigis_pointwise_acc3     | (A''*B')'    | 13     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|aigis_pointwise_acc3     | (A''*B')'    | 13     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|aigis_pointwise_acc3     | (A''*B')'    | 13     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|aigis_pointwise_acc3     | (A''*B')'    | 13     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|aigis_pointwise_acc3_ntt | (A''*B')'    | 30     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|aigis_pointwise_acc3_ntt | (A''*B')'    | 30     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|aigis_pointwise_acc3_ntt | (A''*B')'    | 30     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|aigis_pointwise_acc3_ntt | (A''*B')'    | 30     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 0    | 1    | 
+|pq_intt_core             | ((A'*B)')'   | 30     | 11     | -      | -      | 28     | 1    | 0    | -    | -    | -     | 1    | 1    | 
+|pq_intt_core             | ((A'*B)')'   | 30     | 11     | -      | -      | 28     | 1    | 0    | -    | -    | -     | 1    | 1    | 
+|pq_intt_core             | ((A'*B'')')' | 30     | 18     | -      | -      | 31     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|pq_intt_core             | ((A''*B')')' | 30     | 18     | -      | -      | 32     | 2    | 1    | -    | -    | -     | 1    | 1    | 
+|pq_ntt_core              | ((A'*B)')'   | 30     | 18     | -      | -      | 32     | 1    | 0    | -    | -    | -     | 1    | 1    | 
++-------------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |  3153|
+|3     |DSP48E1  |    13|
+|4     |LUT1     |  1903|
+|5     |LUT2     |  5653|
+|6     |LUT3     | 11071|
+|7     |LUT4     |  6286|
+|8     |LUT5     | 10975|
+|9     |LUT6     | 14264|
+|10    |MUXF7    |   501|
+|11    |MUXF8    |    19|
+|12    |RAM32M   |   314|
+|13    |RAM32X1D |    74|
+|14    |RAM64M   |  1445|
+|15    |RAM64X1D |    18|
+|16    |RAMB18E1 |    66|
+|17    |RAMB36E1 |     9|
+|18    |SRL16E   |   235|
+|19    |FDRE     | 27238|
+|20    |FDSE     |   112|
+|21    |IBUF     |    43|
+|22    |OBUF     |    36|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:00 ; elapsed = 00:01:08 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:39 ; elapsed = 00:00:59 . Memory (MB): peak = 2305.672 ; gain = 1079.121
+Synthesis Optimization Complete : Time (s): cpu = 00:01:00 ; elapsed = 00:01:08 . Memory (MB): peak = 2305.672 ; gain = 1304.934
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.517 . Memory (MB): peak = 2305.672 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5612 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 2305.672 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1851 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 314 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 74 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 1445 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 18 instances
+
+Synth Design complete | Checksum: 6b5349af
+INFO: [Common 17-83] Releasing license: Synthesis
+300 Infos, 320 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:11 ; elapsed = 00:01:21 . Memory (MB): peak = 2305.672 ; gain = 1794.652
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.097 . Memory (MB): peak = 2305.672 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/00_code/08_PQC_FPGA/AML-KEM-OSH.xpr_2023/AML-KEM-OSH/AML-KEM-OSH.runs/synth_1/aml_kem_top.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 2305.672 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_utilization -file aml_kem_top_utilization_synth.rpt -pb aml_kem_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jul  1 14:28:05 2026...
